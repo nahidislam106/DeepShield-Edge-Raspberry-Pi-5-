@@ -34,6 +34,16 @@
 
 ---
 
+## Screenshots
+
+<p align="center">
+  <img src="demo_screen_shot.jpeg" alt="DeepShield Edge on Raspberry Pi 7\" Touchscreen" width="80%">
+  <br>
+  <em>DeepShield Edge running on Raspberry Pi 5 with 7" touchscreen — live camera feed, real-time verdict, confidence ruler, and attribution map</em>
+</p>
+
+---
+
 ## Quick Start
 
 ### On Raspberry Pi (Raspberry Pi OS Bookworm, 64-bit)
