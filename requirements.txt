@@ -1,0 +1,9 @@
+fastapi>=0.110
+uvicorn>=0.29
+python-multipart>=0.0.9
+pydantic>=2
+onnxruntime>=1.17
+numpy>=1.26
+# On Raspberry Pi OS install OpenCV with apt (python3-opencv) -> install.sh does this.
+# Elsewhere (laptop testing) pip works; stay below 5.x.
+opencv-python-headless>=4.8,<5

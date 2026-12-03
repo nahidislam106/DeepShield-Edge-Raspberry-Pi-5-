@@ -1,0 +1,70 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Data & runtime
+data/captures/*
+!data/captures/.gitkeep
+logs/
+*.log
+
+# Models (large binary files - use Git LFS or download separately)
+models/*.onnx
+models/*.bin
+models/*.pt
+models/*.pth
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Testing
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+.hypothesis/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+pip-wheel-metadata/
+
+# Temporary files
+*.tmp
+*.temp
+.tmp/
+
+# Kiosk / display
+*.desktop.bak
+
+# Camera / hardware
+/video*.mp4
+/image*.jpg

@@ -1,0 +1,4 @@
+[Desktop Entry]
+Type=Application
+Name=DeepShield Kiosk
+Exec=__APP_DIR__/deploy/kiosk.sh
